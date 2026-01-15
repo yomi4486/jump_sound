@@ -1,0 +1,700 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		AF7421DC2F17AAAA00DDCB5C /* jump-paypay Watch App.app in Embed Watch Content */ = {isa = PBXBuildFile; fileRef = AF7421DB2F17AAAA00DDCB5C /* jump-paypay Watch App.app */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		AF7421DD2F17AAAA00DDCB5C /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = AF7421CF2F17AAAA00DDCB5C /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = AF7421DA2F17AAAA00DDCB5C;
+			remoteInfo = "jump-paypay Watch App";
+		};
+		AF7421EE2F17AAAB00DDCB5C /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = AF7421CF2F17AAAA00DDCB5C /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = AF7421DA2F17AAAA00DDCB5C;
+			remoteInfo = "jump-paypay Watch App";
+		};
+		AF7421F82F17AAAB00DDCB5C /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = AF7421CF2F17AAAA00DDCB5C /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = AF7421DA2F17AAAA00DDCB5C;
+			remoteInfo = "jump-paypay Watch App";
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		AF7422042F17AAAB00DDCB5C /* Embed Watch Content */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "$(CONTENTS_FOLDER_PATH)/Watch";
+			dstSubfolderSpec = 16;
+			files = (
+				AF7421DC2F17AAAA00DDCB5C /* jump-paypay Watch App.app in Embed Watch Content */,
+			);
+			name = "Embed Watch Content";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		AF7421D52F17AAAA00DDCB5C /* jump-paypay.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "jump-paypay.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		AF7421DB2F17AAAA00DDCB5C /* jump-paypay Watch App.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "jump-paypay Watch App.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		AF7421ED2F17AAAB00DDCB5C /* jump-paypay Watch AppTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "jump-paypay Watch AppTests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+		AF7421F72F17AAAB00DDCB5C /* jump-paypay Watch AppUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "jump-paypay Watch AppUITests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		AF7422222F17AD7500DDCB5C /* Exceptions for "jump-paypay Watch App" folder in "jump-paypay" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				paypay.m4a,
+			);
+			target = AF7421D42F17AAAA00DDCB5C /* jump-paypay */;
+		};
+		AF7422232F17AD7500DDCB5C /* Exceptions for "jump-paypay Watch App" folder in "jump-paypay Watch AppTests" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				paypay.m4a,
+			);
+			target = AF7421EC2F17AAAB00DDCB5C /* jump-paypay Watch AppTests */;
+		};
+		AF7422242F17AD7500DDCB5C /* Exceptions for "jump-paypay Watch App" folder in "jump-paypay Watch AppUITests" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				paypay.m4a,
+			);
+			target = AF7421F62F17AAAB00DDCB5C /* jump-paypay Watch AppUITests */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		AF7421DF2F17AAAA00DDCB5C /* jump-paypay Watch App */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				AF7422222F17AD7500DDCB5C /* Exceptions for "jump-paypay Watch App" folder in "jump-paypay" target */,
+				AF7422232F17AD7500DDCB5C /* Exceptions for "jump-paypay Watch App" folder in "jump-paypay Watch AppTests" target */,
+				AF7422242F17AD7500DDCB5C /* Exceptions for "jump-paypay Watch App" folder in "jump-paypay Watch AppUITests" target */,
+			);
+			path = "jump-paypay Watch App";
+			sourceTree = "<group>";
+		};
+		AF7421F02F17AAAB00DDCB5C /* jump-paypay Watch AppTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "jump-paypay Watch AppTests";
+			sourceTree = "<group>";
+		};
+		AF7421FA2F17AAAB00DDCB5C /* jump-paypay Watch AppUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "jump-paypay Watch AppUITests";
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		AF7421D82F17AAAA00DDCB5C /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		AF7421EA2F17AAAB00DDCB5C /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		AF7421F42F17AAAB00DDCB5C /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		AF7421CE2F17AAAA00DDCB5C = {
+			isa = PBXGroup;
+			children = (
+				AF7421DF2F17AAAA00DDCB5C /* jump-paypay Watch App */,
+				AF7421F02F17AAAB00DDCB5C /* jump-paypay Watch AppTests */,
+				AF7421FA2F17AAAB00DDCB5C /* jump-paypay Watch AppUITests */,
+				AF7421D62F17AAAA00DDCB5C /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		AF7421D62F17AAAA00DDCB5C /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				AF7421D52F17AAAA00DDCB5C /* jump-paypay.app */,
+				AF7421DB2F17AAAA00DDCB5C /* jump-paypay Watch App.app */,
+				AF7421ED2F17AAAB00DDCB5C /* jump-paypay Watch AppTests.xctest */,
+				AF7421F72F17AAAB00DDCB5C /* jump-paypay Watch AppUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		AF7421D42F17AAAA00DDCB5C /* jump-paypay */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = AF7422052F17AAAB00DDCB5C /* Build configuration list for PBXNativeTarget "jump-paypay" */;
+			buildPhases = (
+				AF7421D32F17AAAA00DDCB5C /* Resources */,
+				AF7422042F17AAAB00DDCB5C /* Embed Watch Content */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				AF7421DE2F17AAAA00DDCB5C /* PBXTargetDependency */,
+			);
+			name = "jump-paypay";
+			packageProductDependencies = (
+			);
+			productName = "jump-paypay";
+			productReference = AF7421D52F17AAAA00DDCB5C /* jump-paypay.app */;
+			productType = "com.apple.product-type.application.watchapp2-container";
+		};
+		AF7421DA2F17AAAA00DDCB5C /* jump-paypay Watch App */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = AF7422012F17AAAB00DDCB5C /* Build configuration list for PBXNativeTarget "jump-paypay Watch App" */;
+			buildPhases = (
+				AF7421D72F17AAAA00DDCB5C /* Sources */,
+				AF7421D82F17AAAA00DDCB5C /* Frameworks */,
+				AF7421D92F17AAAA00DDCB5C /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				AF7421DF2F17AAAA00DDCB5C /* jump-paypay Watch App */,
+			);
+			name = "jump-paypay Watch App";
+			packageProductDependencies = (
+			);
+			productName = "jump-paypay Watch App";
+			productReference = AF7421DB2F17AAAA00DDCB5C /* jump-paypay Watch App.app */;
+			productType = "com.apple.product-type.application";
+		};
+		AF7421EC2F17AAAB00DDCB5C /* jump-paypay Watch AppTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = AF7422082F17AAAB00DDCB5C /* Build configuration list for PBXNativeTarget "jump-paypay Watch AppTests" */;
+			buildPhases = (
+				AF7421E92F17AAAB00DDCB5C /* Sources */,
+				AF7421EA2F17AAAB00DDCB5C /* Frameworks */,
+				AF7421EB2F17AAAB00DDCB5C /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				AF7421EF2F17AAAB00DDCB5C /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				AF7421F02F17AAAB00DDCB5C /* jump-paypay Watch AppTests */,
+			);
+			name = "jump-paypay Watch AppTests";
+			packageProductDependencies = (
+			);
+			productName = "jump-paypay Watch AppTests";
+			productReference = AF7421ED2F17AAAB00DDCB5C /* jump-paypay Watch AppTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		AF7421F62F17AAAB00DDCB5C /* jump-paypay Watch AppUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = AF74220B2F17AAAB00DDCB5C /* Build configuration list for PBXNativeTarget "jump-paypay Watch AppUITests" */;
+			buildPhases = (
+				AF7421F32F17AAAB00DDCB5C /* Sources */,
+				AF7421F42F17AAAB00DDCB5C /* Frameworks */,
+				AF7421F52F17AAAB00DDCB5C /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				AF7421F92F17AAAB00DDCB5C /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				AF7421FA2F17AAAB00DDCB5C /* jump-paypay Watch AppUITests */,
+			);
+			name = "jump-paypay Watch AppUITests";
+			packageProductDependencies = (
+			);
+			productName = "jump-paypay Watch AppUITests";
+			productReference = AF7421F72F17AAAB00DDCB5C /* jump-paypay Watch AppUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		AF7421CF2F17AAAA00DDCB5C /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1620;
+				LastUpgradeCheck = 1620;
+				TargetAttributes = {
+					AF7421D42F17AAAA00DDCB5C = {
+						CreatedOnToolsVersion = 16.2;
+					};
+					AF7421DA2F17AAAA00DDCB5C = {
+						CreatedOnToolsVersion = 16.2;
+					};
+					AF7421EC2F17AAAB00DDCB5C = {
+						CreatedOnToolsVersion = 16.2;
+						TestTargetID = AF7421DA2F17AAAA00DDCB5C;
+					};
+					AF7421F62F17AAAB00DDCB5C = {
+						CreatedOnToolsVersion = 16.2;
+						TestTargetID = AF7421DA2F17AAAA00DDCB5C;
+					};
+				};
+			};
+			buildConfigurationList = AF7421D22F17AAAA00DDCB5C /* Build configuration list for PBXProject "jump-paypay" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = AF7421CE2F17AAAA00DDCB5C;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = AF7421D62F17AAAA00DDCB5C /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				AF7421D42F17AAAA00DDCB5C /* jump-paypay */,
+				AF7421DA2F17AAAA00DDCB5C /* jump-paypay Watch App */,
+				AF7421EC2F17AAAB00DDCB5C /* jump-paypay Watch AppTests */,
+				AF7421F62F17AAAB00DDCB5C /* jump-paypay Watch AppUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		AF7421D32F17AAAA00DDCB5C /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		AF7421D92F17AAAA00DDCB5C /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		AF7421EB2F17AAAB00DDCB5C /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		AF7421F52F17AAAB00DDCB5C /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		AF7421D72F17AAAA00DDCB5C /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		AF7421E92F17AAAB00DDCB5C /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		AF7421F32F17AAAB00DDCB5C /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		AF7421DE2F17AAAA00DDCB5C /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = AF7421DA2F17AAAA00DDCB5C /* jump-paypay Watch App */;
+			targetProxy = AF7421DD2F17AAAA00DDCB5C /* PBXContainerItemProxy */;
+		};
+		AF7421EF2F17AAAB00DDCB5C /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = AF7421DA2F17AAAA00DDCB5C /* jump-paypay Watch App */;
+			targetProxy = AF7421EE2F17AAAB00DDCB5C /* PBXContainerItemProxy */;
+		};
+		AF7421F92F17AAAB00DDCB5C /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = AF7421DA2F17AAAA00DDCB5C /* jump-paypay Watch App */;
+			targetProxy = AF7421F82F17AAAB00DDCB5C /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		AF7421FF2F17AAAB00DDCB5C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		AF7422002F17AAAB00DDCB5C /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SWIFT_COMPILATION_MODE = wholemodule;
+			};
+			name = Release;
+		};
+		AF7422022F17AAAB00DDCB5C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"jump-paypay Watch App/Preview Content\"";
+				DEVELOPMENT_TEAM = BW525QZA2J;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "jump-paypay";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				INFOPLIST_KEY_WKWatchOnly = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "xenfo.jump-paypay.watchkitapp";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				WATCHOS_DEPLOYMENT_TARGET = 11.2;
+			};
+			name = Debug;
+		};
+		AF7422032F17AAAB00DDCB5C /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"jump-paypay Watch App/Preview Content\"";
+				DEVELOPMENT_TEAM = BW525QZA2J;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "jump-paypay";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				INFOPLIST_KEY_WKWatchOnly = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "xenfo.jump-paypay.watchkitapp";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				VALIDATE_PRODUCT = YES;
+				WATCHOS_DEPLOYMENT_TARGET = 11.2;
+			};
+			name = Release;
+		};
+		AF7422062F17AAAB00DDCB5C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = BW525QZA2J;
+				INFOPLIST_KEY_CFBundleDisplayName = "jump-paypay";
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "xenfo.jump-paypay";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		AF7422072F17AAAB00DDCB5C /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = BW525QZA2J;
+				INFOPLIST_KEY_CFBundleDisplayName = "jump-paypay";
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "xenfo.jump-paypay";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		AF7422092F17AAAB00DDCB5C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = BW525QZA2J;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "xenfo.jump-paypay-Watch-AppTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/jump-paypay Watch App.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/jump-paypay Watch App";
+				WATCHOS_DEPLOYMENT_TARGET = 11.2;
+			};
+			name = Debug;
+		};
+		AF74220A2F17AAAB00DDCB5C /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = BW525QZA2J;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "xenfo.jump-paypay-Watch-AppTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/jump-paypay Watch App.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/jump-paypay Watch App";
+				VALIDATE_PRODUCT = YES;
+				WATCHOS_DEPLOYMENT_TARGET = 11.2;
+			};
+			name = Release;
+		};
+		AF74220C2F17AAAB00DDCB5C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = BW525QZA2J;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "xenfo.jump-paypay-Watch-AppUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				TEST_TARGET_NAME = "jump-paypay Watch App";
+				WATCHOS_DEPLOYMENT_TARGET = 11.2;
+			};
+			name = Debug;
+		};
+		AF74220D2F17AAAB00DDCB5C /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = BW525QZA2J;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "xenfo.jump-paypay-Watch-AppUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				TEST_TARGET_NAME = "jump-paypay Watch App";
+				VALIDATE_PRODUCT = YES;
+				WATCHOS_DEPLOYMENT_TARGET = 11.2;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		AF7421D22F17AAAA00DDCB5C /* Build configuration list for PBXProject "jump-paypay" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AF7421FF2F17AAAB00DDCB5C /* Debug */,
+				AF7422002F17AAAB00DDCB5C /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		AF7422012F17AAAB00DDCB5C /* Build configuration list for PBXNativeTarget "jump-paypay Watch App" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AF7422022F17AAAB00DDCB5C /* Debug */,
+				AF7422032F17AAAB00DDCB5C /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		AF7422052F17AAAB00DDCB5C /* Build configuration list for PBXNativeTarget "jump-paypay" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AF7422062F17AAAB00DDCB5C /* Debug */,
+				AF7422072F17AAAB00DDCB5C /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		AF7422082F17AAAB00DDCB5C /* Build configuration list for PBXNativeTarget "jump-paypay Watch AppTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AF7422092F17AAAB00DDCB5C /* Debug */,
+				AF74220A2F17AAAB00DDCB5C /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		AF74220B2F17AAAB00DDCB5C /* Build configuration list for PBXNativeTarget "jump-paypay Watch AppUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AF74220C2F17AAAB00DDCB5C /* Debug */,
+				AF74220D2F17AAAB00DDCB5C /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = AF7421CF2F17AAAA00DDCB5C /* Project object */;
+}
